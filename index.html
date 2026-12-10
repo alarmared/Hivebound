@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hivebound</title>
+    <link rel="icon" type="image/png" href="./assets/1F41D-CBlnrIPe.png">
+    <script type="module" crossorigin src="./assets/index-CrCZxq92.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Ccq2KhPJ.css">
+  </head>
+  <body class="menu-mode">
+    <main>
+      <header>
+        <h1>Hivebound</h1>
+        <p id="mission" role="status"></p>
+        <p id="stage-label"></p>
+      </header>
+      <section id="menu" aria-label="Hivebound main menu" inert aria-busy="true">
+        <div class="title-garden">
+          <div class="title-art" aria-hidden="true">
+            <div class="bee-halo"></div>
+            <img class="title-bee" src="data:image/png;base64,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" alt="">
+            <img class="title-tree" src="data:image/png;base64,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" alt="">
+            <img class="title-flower" src="data:image/png;base64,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" alt="">
+            <img class="title-hive" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAMAAABiM0N1AAABblBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD0qkEAAAD86ivfzybZlzoBAQAZEQcODQLtpT/upj9IQwxWPBcuIAxVOxcSDQV6VSAlIgbdmju5gTEwIQ3Ojzfr2ihONxXu3SnooT4mGwqodS28gzLhnTwgFwnv3ikGBALt3Ciqnh03Jg+OYya4gDHcmTstHwwvIQx7ViEMCQPemzurnx16VSG7gjLNjzcLCANQOBUDAgE0JA6toR7amDqMYSU2JQ4mIwaNYiWsoB0nJAfPkDe+hTMfFgjinTw/LBFRORYeFQjlnz08KhDfmzs9KxC/hTPvp0A5KA/g0CYkGQqmdCznoT3J+PzhAAAALXRSTlMAlfPJ+fCUB8gGGMfD6UYX9H/FbtAZCOLP6kX4lkjr8ZeBbS3lGhwu44IbbPKLNaT1AAAByklEQVRYw+3XV1PCQBQF4IB0VGyAvXfdAwTFTlUQ7L333nv798IEnUHZZGMYHzTnNTPfZDc3d+9ynBo1/yL5YEq+JATGMEAkI4ArS/4xZCzNY91sU6OR7rSWQUbKO6nvU4ZobIx8TdbFTaQkMwUqRfSGEDYouUsv6KJAeYgRGdArrBRIizE50Bu6Gb88BerpESBCrQFGCHC7XG54cwD1ud196M8BlMqQJwfQoNfb7yE5gD4f/B3os4J+Bm1jQnCmBPLH0A52BWhaIbSPk3AKCI8ohHoHcHg8OrqadJRBZG9AKOagUoj4jg42l2dmfYqhzEJQoV+BJvGcarKTiqHBjyarFPIMpZusBKSDT0pKN1nh10EVBarFCpGReRRQj+x1OVAAJgpUjSU50DAMFKgGQTnQAipp81Edf8ruhKCnzUdcPa7YoQh1ZRxnL+IfWJ1xXmujD5EdSMTZnPg1ikWmWocV948sju8WJUax+djixNOdtHNxieYW8Um7rR2JM8n9OYezSWryt1vBb4XEmI0IjxKL9IXN0VAELK4F/L1Zjjj/3HDybNIWG5nufhaNXmzi12tszNdIc6HGVKH7bugKTIZCs3rNVqNGft4BdhqvVejX4ZEAAAAASUVORK5CYII=" alt="">
+          </div>
+          <div class="garden-slogan"><h2>A little bee. A big adventure.</h2><p>Collect, explore and learn about pollination.</p></div>
+        </div>
+        <nav class="menu-navigation" aria-labelledby="menu-title">
+          <p class="welcome">Welcome, explorer</p>
+          <h2 id="menu-title">Ready to play?</h2>
+          <p>Your garden adventure starts here.</p>
+          <div class="menu-actions">
+            <button id="play-game" class="primary" type="button">Play Game</button>
+            <button id="how-to-play" type="button">How to Play</button>
+            <button type="button" id="discoveries-open">Bee Discoveries <span id="menu-discovery-count">0/40</span></button>
+            <button id="personal-best" type="button">Personal Best</button>
+            <button id="shop-open" type="button">Hive Shop <span id="menu-tokens">0 tokens</span></button>
+            <button id="settings-open" type="button">Settings</button>
+          </div>
+          <p class="pace-reminder">Play at your own pace.</p>
+        </nav>
+      </section>
+      <section id="shop" hidden aria-labelledby="shop-title">
+        <div class="shop-heading"><div><h2 id="shop-title">Hive Shop</h2><strong id="shop-balance"></strong></div><button class="back-menu">Back to Menu</button></div>
+        <p>Earn Honey Tokens by finishing gardens. Choose a look for your bee.</p>
+        <div class="shop-categories"><button id="shop-accessories">Accessories</button><button id="shop-trails">Trails</button></div>
+        <div id="shop-items"></div>
+        <p id="shop-status" role="status"></p>
+      </section>
+      <dialog id="purchase-confirmation" aria-labelledby="purchase-title" aria-describedby="purchase-text">
+        <h2 id="purchase-title">Confirm purchase</h2><p id="purchase-text"></p>
+        <dl class="purchase-costs">
+          <div><dt>Current balance</dt><dd id="purchase-balance"></dd></div>
+          <div><dt>Item price</dt><dd id="purchase-price"></dd></div>
+          <div><dt>Remaining balance</dt><dd id="purchase-remaining"></dd></div>
+        </dl>
+        <div class="purchase-actions">
+          <button id="purchase-cancel" autofocus>Cancel Purchase</button>
+          <button id="purchase-yes">Buy Item</button>
+        </div>
+      </dialog>
+      <section id="collection" hidden aria-labelledby="collection-title">
+        <div class="collection-head"><h2 id="collection-title">Bee Discoveries</h2><button class="back-menu">Back to Menu</button></div>
+        <div class="collection-count"><strong id="collection-count"></strong><span id="collection-percent"></span></div>
+        <progress id="collection-progress" max="40" value="0" aria-label="Discoveries collected"></progress>
+        <div id="discovery-grid" role="group" aria-label="Discovery entries"></div>
+        <article id="discovery-detail" aria-live="polite"></article>
+      </section>
+      <section id="tutorial-reading" class="menu-page" hidden aria-labelledby="reading-title">
+        <h2 id="reading-title">Practice discovery</h2>
+        <article class="discovery-card"></article>
+        <button type="button" id="read-continue">Continue to question</button>
+      </section>
+      <section id="help-screen" class="menu-page" aria-labelledby="help-title" hidden>
+        <h2 id="help-title" tabindex="-1">Practice complete!</h2>
+        <p>You found the hive! The adventure has three gardens, each a little trickier. Finish a garden without a hit to earn three stars.</p>
+        <article id="tutorial-award" class="discovery-card" hidden></article>
+        <button type="button" class="back-menu" id="start-adventure">Start Adventure</button>
+        <button type="button" class="back-menu">Return to Menu</button>
+      </section>
+      <section id="best-screen" class="menu-page" aria-labelledby="best-title" hidden>
+        <h2 id="best-title" tabindex="-1">Personal Best</h2>
+        <p>Your records in this browser.</p>
+        <dl id="menu-records" class="record-list"></dl>
+        <button type="button" class="back-menu">Back to Menu</button>
+      </section>
+      <section id="play" aria-label="Play Hivebound" hidden>
+        <aside id="hud" aria-label="Scoreboard">
+          <div class="card" role="status"><b>Score</b><strong id="score">0</strong><small>Points earned</small></div>
+          <div class="card"><b>Pollen</b><strong id="pollen"></strong><small>Flowers collected</small></div>
+          <div class="card"><b>Lives</b><div class="lives"><strong><span id="life-count"></span> / <span id="life-max"></span></strong><span id="life-icons" aria-hidden="true"></span></div><small>Lives remaining</small></div>
+          <div class="card instructions"><p id="controls"><b>Steer with WASD</b><br>or arrow keys.</p><p id="life-status" role="status"></p></div>
+          <div class="garden-actions"><button type="button" id="practice-restart" hidden>Restart</button><button type="button" id="settings-game">Settings</button><button type="button" id="leave-game">Main Menu</button></div>
+        </aside>
+        <div id="garden">
+          <canvas id="maze" aria-label="Hivebound garden maze" aria-describedby="controls hive-status life-status">
+            Your browser needs canvas support to show the maze.
+          </canvas>
+        </div>
+        <div id="learning">
+          <section class="card" aria-labelledby="goal-heading">
+            <h2 id="goal-heading">Your goal</h2>
+            <p>Collect every flower.<br>Earn <span id="flower-points"></span> points each.<br>Return to the hive.</p>
+            <b id="hive-status"></b>
+          </section>
+
+        </div>
+      </section>
+      <section id="results" aria-labelledby="results-title" hidden>
+        <h2 id="results-title">Stage complete!</h2>
+        <p id="results-details">You made it back to the hive.</p>
+        <div class="results-summary">
+          <p>Run score <strong id="final-score"></strong></p>
+          <p id="total-rating" hidden>Total stars <strong id="total-stars"></strong></p>
+          <p>Pollen collected <strong id="final-pollen"></strong></p>
+        </div>
+        <p class="progress">
+          <span>Stage points: <strong id="stage-points"></strong></span>
+          <span>Lives left: <strong id="final-lives"></strong></span>
+          <span id="reward-row">Hive bonus: <strong id="completion-reward"></strong></span>
+        </p>
+        <ul id="stage-ratings" aria-label="Stage ratings" hidden></ul>
+        <section class="personal-best" aria-labelledby="personal-best-title">
+          <h3 id="personal-best-title">Personal bests</h3>
+          <p id="new-record" role="status" hidden>New personal best!</p>
+          <dl class="record-list">
+            <div><dt>Highest score</dt><dd id="best-score"></dd></div>
+            <div><dt>Most stars in a run</dt><dd id="best-stars"></dd></div>
+            <div><dt>Furthest stage</dt><dd id="best-stage"></dd></div>
+            <div><dt>Completed runs</dt><dd id="completed-runs"></dd></div>
+          </dl>
+        </section>
+        <section id="token-reward" aria-label="Stage reward" hidden>
+          <div><strong id="tokens-earned"></strong><small>Stage reward</small></div>
+          <div><small>Total balance</small><strong id="reward-balance"></strong></div>
+        </section>
+        <article id="result-discovery" class="discovery-card" hidden></article>
+        <button type="button" id="replay" aria-describedby="results-title results-details">Play again</button>
+        <button type="button" id="results-menu" hidden>Main Menu</button>
+      </section>
+      <section id="question-screen" aria-labelledby="question-title" hidden>
+        <h2 id="question-title">Bee question</h2>
+        <p id="question-text"></p>
+        <div id="answers" role="group" aria-labelledby="question-text"></div>
+        <p id="answer-feedback" role="status"></p>
+        <button type="button" id="question-continue" aria-describedby="answer-feedback" hidden>Next Stage</button>
+      </section>
+      <nav id="quiz-practice-actions" aria-label="Practice options" hidden><button type="button">Restart tutorial</button><button type="button">Return to Menu</button></nav>
+      <footer>
+        Emoji artwork by <a href="https://openmoji.org/">OpenMoji</a>.
+        Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+        <span id="version">v1.0.0</span>
+      </footer>
+      <dialog id="settings" aria-labelledby="settings-title">
+        <h2 id="settings-title">Settings</h2>
+        <fieldset><legend>Audio</legend>
+          <label><input type="checkbox" id="musicEnabled"> Background music</label>
+          <label for="musicVolume">Music volume <output for="musicVolume"></output></label><input type="range" id="musicVolume" min="0" max="100">
+          <label><input type="checkbox" id="effectsEnabled"> Sound effects</label>
+          <label for="effectsVolume">Sound effects volume <output for="effectsVolume"></output></label><input type="range" id="effectsVolume" min="0" max="100">
+        </fieldset>
+        <fieldset>
+          <legend>Accessibility</legend>
+          <label><input type="checkbox" id="reducedMotion" aria-describedby="reduced-motion-help"> Reduce decorative motion</label>
+          <p id="reduced-motion-help">Reduces decorative animations and hides cosmetic trails during gameplay.</p>
+        </fieldset>
+        <button type="button" id="settings-defaults">Restore Default Settings</button>
+        <button type="button" id="settings-back">Back to Menu</button>
+      </dialog>
+      <dialog id="leave-confirmation" aria-labelledby="leave-title">
+        <h2 id="leave-title">Leave this garden?</h2>
+        <p>Your current run will end. Your saved personal bests will stay.</p>
+        <button type="button" id="keep-playing" autofocus>Keep Playing</button>
+        <button type="button" id="confirm-leave">Back to Menu</button>
+      </dialog>
+    </main>
+  </body>
+</html>
